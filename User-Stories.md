@@ -9,12 +9,22 @@
 ## Create
 
 ### * Admins should be able to create new foods with their own description, price and food image
+### * Create Food Page should redirect Admin to the foods section after creation
 
 ## Read
 
+### * Users and Admins should be able to view list of Food tiles in the Foods Section
+### * Food tiles should be able to open up a Food Detail Modal that shows food reviews and description
+
 ## Update
 
+### * Admins should be able to access all foods in the "Kitchen" Page
+### * Admins should be able to update food details and changes should update without refresh
+
 ## Delete
+
+### * Only Admins should be able to delete Foods
+### * Upon deletion, Food data should not persist in the page and any food information should also be deleted
 
 # 2. Food Orders
 
