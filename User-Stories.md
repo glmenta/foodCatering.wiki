@@ -30,9 +30,18 @@
 
 ## Create
 
+### * User should be able to create food orders through Home Page Menu
+### * Upon creation, user should see a popup asking if they want to stay in the menu or be redirected to their Food Cart
+### * Food Order creation should include quantity and food
+
 ## Read
 
+### * Users should be able to see Food Orders in Food Cart Page
+### * Food Cart Page should have a list of Food Orders, and grouped by filters
+
 ## Update
+
+### * Users should be able to update quantity for their food order
 
 ## Delete
 
