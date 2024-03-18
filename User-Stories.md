@@ -42,20 +42,31 @@
 ## Update
 
 ### * Users should be able to update quantity for their food order
+### * No refresh should be necessary to see updated changes and users should be redirected back to the Food Cart Page
 
 ## Delete
+
+### * Users should be able to see a delete option for each food order in the Food Cart Page
+### * No refresh should be needed after deletion, and deleted food order must be deleted from orders if it is inside an order
 
 # 3. Orders
 
 ## Create
 
+### * Users should be able to create a new order based on existing food in food menu 
+### * Upon creation, users should be prompted a message if they would like to add more food and  redirected back to their cart
+### * New Orders should show in the Orders Page
+
 ## Read
+
+### * Users should be able to see their message history inside the Order Detail Modal
+### * Order Detail Modal should include a list of the orders with the quantity for each food order and the total cost for their order
 
 ## Update
 
 ## Delete
 
-# 4. Comments
+# 4. Reviews
 
 ## Create
 
@@ -63,7 +74,7 @@
 
 ## Delete
 
-# 4. Comments
+# 4. Messages
 
 ## Create
 
